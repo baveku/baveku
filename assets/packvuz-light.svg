@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" fill="none" role="img" aria-label="Packvuz.swift — Packvuz (Vũ Bách)">
+  <defs>
+    <clipPath id="xc-clip-light">
+      <rect x="1" y="1" width="858" height="258" rx="14"/>
+    </clipPath>
+    <linearGradient id="xc-bg-light" x1="0" y1="0" x2="0" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F9FAFC"/>
+    </linearGradient>
+    <radialGradient id="xc-glow-light" cx="86%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#0071E3" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0071E3" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Exact Packvuz PV emblem -->
+    <linearGradient id="pv-b-light" x1="6" y1="3" x2="58" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#232936"/><stop offset="0.52" stop-color="#12151C"/><stop offset="1" stop-color="#090B0F"/>
+    </linearGradient>
+    <linearGradient id="pv-r-light" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="pv-s-light" x1="32" y1="18.5" x2="32" y2="45.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.58" stop-color="#F2F4F8"/><stop offset="1" stop-color="#C2C9D6"/>
+    </linearGradient>
+    <linearGradient id="pv-c-light" x1="25.4" y1="39.5" x2="25.4" y2="45.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3CA6FF"/><stop offset="1" stop-color="#0071E3"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .ibeam { animation: blink 1.15s step-end infinite; }
+  </style>
+
+  <g clip-path="url(#xc-clip-light)">
+    <rect x="1" y="1" width="858" height="258" rx="14" fill="url(#xc-bg-light)"/>
+    <rect x="1" y="1" width="858" height="258" fill="url(#xc-glow-light)"/>
+
+    <!-- macOS Xcode Title Bar -->
+    <rect x="1" y="1" width="858" height="38" fill="#F2F4F8" fill-opacity="1"/>
+    <line x1="1" y1="39" x2="859" y2="39" stroke="#E1E6EF" stroke-opacity="1" stroke-width="1"/>
+
+    <!-- Window Controls -->
+    <circle cx="22" cy="20" r="5" fill="#FF5F56"/>
+    <circle cx="38" cy="20" r="5" fill="#FFBD2E"/>
+    <circle cx="54" cy="20" r="5" fill="#27C93F"/>
+
+    <!-- Centered File Title with PV Icon -->
+    <g transform="translate(362, 11) scale(0.28)">
+      <rect x="2.4" y="2.4" width="59.2" height="59.2" rx="16" fill="url(#pv-b-light)"/>
+      <rect x="2.4" y="2.4" width="59.2" height="59.2" rx="16" fill="none" stroke="url(#pv-r-light)" stroke-width="1.5"/>
+      <path d="M15 45.5V18.5h8.8c4.6 0 7.6 2.8 7.6 7.1 0 4.3-3 7.1-7.6 7.1h-4.7v12.8H15Zm4.1-16.4h4.5c2.3 0 3.7-1.3 3.7-3.5 0-2.1-1.4-3.4-3.7-3.4h-4.5v6.9Z" fill="url(#pv-s-light)"/>
+      <path d="M31.2 18.5h4.3l4.6 18.7 4.6-18.7H49l-6.9 27h-4l-6.9-27Z" fill="url(#pv-s-light)"/>
+      <path d="M25.4 39.5 28.4 42.5 25.4 45.5 22.4 42.5Z" fill="url(#pv-c-light)"/>
+    </g>
+    <text x="386" y="24" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#454E5C">Packvuz.swift</text>
+    <text x="838" y="24" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7A8496">Swift 6 · Hanoi</text>
+
+    <!-- Subtle Active Line Highlight on Line 8 -->
+    <rect x="1" y="213" width="858" height="23" fill="#0071E3" fill-opacity="0.045"/>
+
+    <!-- Gutter Line Numbers -->
+    <g font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#A0A8B7" text-anchor="end">
+      <text x="34" y="68">1</text>
+      <text x="34" y="91">2</text>
+      <text x="34" y="114">3</text>
+      <text x="34" y="137">4</text>
+      <text x="34" y="160">5</text>
+      <text x="34" y="183">6</text>
+      <text x="34" y="206">7</text>
+      <text x="34" y="229" fill="#4B5565">8</text>
+    </g>
+    <line x1="48" y1="48" x2="48" y2="241" stroke="#E6EAF2" stroke-opacity="1" stroke-width="1"/>
+
+    <!-- Swift Code (Explicit 4-space Xcode Indent at x=92) -->
+    <g font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      <text x="64" y="68"><tspan fill="#9B2393" font-weight="600">struct</tspan><tspan fill="#1F2328"> </tspan><tspan fill="#0B4F79" font-weight="600">Packvuz</tspan><tspan fill="#57606A">: </tspan><tspan fill="#6C36A9">AppleEngineer</tspan><tspan fill="#57606A"> {</tspan></text>
+
+      <text x="92" y="91"><tspan fill="#9B2393" font-weight="600">let</tspan><tspan fill="#1F2328"> name </tspan><tspan fill="#57606A">= </tspan><tspan fill="#C41A16">"Packvuz (Vũ Bách)"</tspan></text>
+
+      <text x="92" y="114"><tspan fill="#9B2393" font-weight="600">let</tspan><tspan fill="#1F2328"> basedIn </tspan><tspan fill="#57606A">= </tspan><tspan fill="#C41A16">"Hanoi, VN"</tspan></text>
+
+      <text x="92" y="137"><tspan fill="#9B2393" font-weight="600">let</tspan><tspan fill="#1F2328"> dayJob </tspan><tspan fill="#57606A">= </tspan><tspan fill="#C41A16">"Real-time iOS &amp; React Native @ Bitu"</tspan></text>
+
+      <text x="92" y="160"><tspan fill="#9B2393" font-weight="600">let</tspan><tspan fill="#1F2328"> nights </tspan><tspan fill="#57606A">= [</tspan><tspan fill="#C41A16">"macOS utilities"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"iOS indie apps"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"Nitro modules"</tspan><tspan fill="#57606A">]</tspan></text>
+
+      <text x="92" y="183"><tspan fill="#9B2393" font-weight="600">let</tspan><tspan fill="#1F2328"> stack </tspan><tspan fill="#57606A">= [</tspan><tspan fill="#C41A16">"Swift"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"AppKit"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"SwiftUI"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"TypeScript"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"WebRTC"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"C++"</tspan><tspan fill="#57606A">]</tspan></text>
+
+      <text x="92" y="206"><tspan fill="#9B2393" font-weight="600">let</tspan><tspan fill="#1F2328"> offDuty </tspan><tspan fill="#57606A">= [</tspan><tspan fill="#C41A16">"piano"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"football"</tspan><tspan fill="#57606A">, </tspan><tspan fill="#C41A16">"games"</tspan><tspan fill="#57606A">]</tspan></text>
+
+      <text x="64" y="229"><tspan fill="#57606A">}</tspan><tspan fill="#6C7986"> // josbach.dev</tspan></text>
+    </g>
+
+    <!-- Native Xcode Insertion I-Beam Cursor -->
+    <rect x="193" y="216.5" width="2" height="16" rx="1" fill="#0071E3" class="ibeam"/>
+  </g>
+
+  <rect x="1" y="1" width="858" height="258" rx="14" fill="none" stroke="#D6DCE6" stroke-opacity="1" stroke-width="1"/>
+</svg>
